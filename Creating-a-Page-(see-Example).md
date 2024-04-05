@@ -93,10 +93,10 @@ namespace RecipeRoulette.Pages
 2. Insert the following `<div>` following the others with the class `nav-item px-3`, changing the href to the page path you defined in your .razor file, and editing the display name to the name of your choice
 ```C#
 <div class="nav-item px-3">
-            <NavLink class="nav-link" href="example">
-                <span class="oi oi-list-rich" aria-hidden="true"></span> Example
-            </NavLink>
-        </div>
+    <NavLink class="nav-link" href="example">
+        <span class="oi oi-list-rich" aria-hidden="true"></span> Example
+    </NavLink>
+</div>
 ```
 
 ## Your page should now be viewable in the application
