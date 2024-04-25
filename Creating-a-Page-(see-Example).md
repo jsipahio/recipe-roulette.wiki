@@ -89,14 +89,12 @@ namespace RecipeRoulette.Pages
 4. View `Example.razor` for an example of how the mixed HTML and C# code works in action
 
 ## Adding your page to the Navigation menu
-1. Open the file `RecipeRoulette/Shared/NavMenu.razor`
+1. Open the file `RecipeRoulette/Shared/Navbar.razor`
 2. Insert the following `<div>` following the others with the class `nav-item px-3`, changing the href to the page path you defined in your .razor file, and editing the display name to the name of your choice
 ```C#
-<div class="nav-item px-3">
-    <NavLink class="nav-link" href="example">
-        <span class="oi oi-list-rich" aria-hidden="true"></span> Example
-    </NavLink>
-</div>
+<li class="nav-item p-2">
+    <NavLink class="nav-link" href="example" style="color: black; font-weight: bold">Example</NavLink>
+</li>
 ```
 
 ## Your page should now be viewable in the application
